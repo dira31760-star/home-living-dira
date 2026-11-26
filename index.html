@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Living</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>HOME LIVING</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#produk">Produk</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+</header>
+
+<section id="home">
+    <h2>Make Your Home Beautiful</h2>
+    <p>Perabotan berkualitas untuk rumah impianmu.</p>
+    <a href="#produk">Belanja Sekarang</a>
+</section>
+
+<section id="produk">
+    <h2>Our Products</h2>
+
+    <input type="text" id="cari"
+    placeholder="Cari perabotan..." onkeyup="cariProduk()">
+
+    <div class="produk">
+        <h3>Sofa</h3>
+        <p>Rp1.500.000</p>
+        <img src="image/Sofa.jpg" alt="sofa" style="width:100%; height:180px; object-fit:cover; border-radius:8px;">
+        <button onclick="tambahKeranjang(1500000)">Beli</button>
+    
+</div>
+
+    <div class="produk">
+        <h3>Lemari Pakaian</h3>
+        <p>Rp750.000</p>
+        <img src="image/Lemari.jpg" alt="sofa" style="width:100%; height:180px; object-fit:cover; border-radius:8px;">
+        <button onclick="tambahKeranjang(750000)">Beli</button>
+    </div>
+
+    <div class="produk">
+        <h3>Meja Rias</h3>
+        <p>Rp400.000</p>
+        <img src="image/Meja Rias.jpg" alt="sofa" style="width:100%; height:180px; object-fit:cover; border-radius:8px;">
+        <button onclick="tambahKeranjang(350000)">Beli</button>
+    </div>
+
+    <div class="produk">
+        <h3>Rak Sepatu</h3>
+        <p>Rp250.000</p>
+        <img src="image/Rak Sepatu.jpg" alt="sofa" style="width:100%; height:180px; object-fit:cover; border-radius:8px;">
+        <button onclick="tambahKeranjang(200000)">Beli</button>
+    </div>
+
+    <div class="produk">
+        <h3>Vas Bunga</h3>
+        <p>Rp150.000</p>
+        <img src="image/Vas Bunga.jpg" alt="sofa" style="width:100%; height:180px; object-fit:cover; border-radius:8px;">
+        <button onclick="tambahKeranjang(200000)">Beli</button>
+    </div>
+
+    <div class="produk">
+        <h3>Tempat Sampah</h3>
+        <p>Rp100.000</p>
+        <img src="image/Tempat Sampah.jpg" alt="sofa" style="width:90%; height:180px; object-fit:cover; border-radius:8px;">
+        <button onclick="tambahKeranjang(200000)">Beli</button>
+    </div>
+
+<div class="produk">
+        <h3>Kursi</h3>
+        <p>Rp250.000</p>
+        <img src="image/kursi.jpg" alt="sofa" style="width:100%; height:150px; object-fit:cover; border-radius:8px;">
+        <button onclick="tambahKeranjang(200000)">Beli</button>
+    </div>
+
+    <div class="produk">
+        <h3>Mirror</h3>
+        <p>Rp300.000</p>
+        <img src="image/Mirror.jpg" alt="sofa" style="width:100%; height:150px; object-fit:cover; border-radius:8px;">
+        <button onclick="tambahKeranjang(200000)">Beli</button>
+    </div>
+
+    <div class="produk">
+        <h3>Meja Makan</h3>
+        <p>Rp3.000.000</p>
+        <img src="image/Meja Makan.jpg" alt="sofa" style="width:100%; height:150px; object-fit:cover; border-radius:8px;">
+        <button onclick="tambahKeranjang(200000)">Beli</button>
+    </div>
+
+    <div class="produk">
+        <h3>Tempat Tidur</h3>
+        <p>Rp5.000.000</p>
+        <img src="image/Tempat Tidur.jpg" alt="sofa" style="width:100%; height:150px; object-fit:cover; border-radius:8px;">
+        <button onclick="tambahKeranjang(200000)">Beli</button>
+    </div>
+
+
+
+    <h3>Keranjang: <span id="jumlah">0</span></h3>
+    <h3>Total: Rp<span id="total">0</span></h3>
+
+    <button onclick="checkout()">Checkout</button>
+</section>
+
+<section id="kontak">
+    <h2>Contact Us</h2>
+    <p>Instagram: @homeliving</p>
+    <p>Email: homeliving@gmail.com</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 Home Living Store</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
